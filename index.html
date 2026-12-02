@@ -138,7 +138,7 @@ h3 { font-size: clamp(1.17rem, 2vw, 1.5rem); line-height: 1.15; letter-spacing: 
   --text: #eae5da;
   --muted: #b7b9ae;
   --line: #3a403b;
-  --accent: #a9b9a8;
+  --accent: #5ba4ff;
   --display: "Barlow Condensed", "Arial Narrow", Impact, sans-serif;
   font-family: "Manrope", system-ui, sans-serif;
 }
@@ -201,6 +201,43 @@ h3 { font-size: clamp(1.7rem, 3vw, 2.35rem); line-height: .99; letter-spacing: .
   .featured .project-meta { flex-wrap: nowrap; }
   .project-meta h3 { font-size: 2rem; }
 }
+:root { --blue-line: #5ba4ff42; }
+body { background: radial-gradient(ellipse 70% 32rem at 82% 0%, #252f38 0%, transparent 100%), var(--bg); }
+.portrait { background: #242a2f; box-shadow: 0 22px 60px #0b121b55; }
+.primary:hover { background: #a6cdff; }
+.section { padding-block: clamp(55px, 7.4vw, 109px); }
+.service p, .experience > div > p { max-width: 48ch; }
+.project-visual { transition: border-color .25s ease, box-shadow .25s ease; }
+.project:hover .project-visual, .project:focus-visible .project-visual { box-shadow: 0 12px 38px #050c164d; }
+.project img { transition: filter .3s, scale .45s cubic-bezier(.2,.65,.2,1); }
+.project:hover img, .project:focus-visible img { scale: 1.025; }
+
+.about { grid-template-columns: minmax(0, 1fr) minmax(0, 1.07fr); gap: clamp(23px, 4.6vw, 72px); align-items: center; }
+.about h2 { font-size: clamp(3.55rem, 6.6vw, 6.9rem); }
+.about-copy { padding: clamp(21px, 3.7vw, 48px); border: 1px solid var(--line); border-left: 2px solid var(--accent); background: linear-gradient(125deg, #222b33, var(--panel) 65%); }
+.about p.lead { max-width: 34ch; margin-bottom: 14px; }
+.about-copy > p { max-width: 52ch; }
+.about-copy > p + p { margin-top: 10px; }
+.about-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin: 23px 0 0; padding-top: 19px; border-top: 1px solid var(--line); }
+.about-facts dt { color: var(--muted); margin-bottom: 5px; font: .68rem/1.4 var(--mono); text-transform: uppercase; letter-spacing: .08em; }
+.about-facts dd { margin: 0; color: var(--accent); font-weight: 800; font-size: .92rem; }
+
+.contact { text-align: center; color: var(--text); background: radial-gradient(ellipse at 50% 0%, #2a3b50, #202932 60%, #1b2127); }
+.contact-panel { max-width: 1080px; padding: clamp(32px, 5.4vw, 78px) clamp(16px, 4vw, 30px); border: 1px solid var(--blue-line); background: #11192338; }
+.contact h2 { max-width: 13ch; margin: 13px auto 18px; font-size: clamp(3.65rem, 8vw, 7.6rem); }
+.contact-copy { max-width: 42ch; margin-inline: auto; color: var(--muted); line-height: 1.6; }
+.contact .actions { justify-content: center; }
+.contact .dark { background: var(--accent); }
+.contact .dark:hover { background: #a6cdff; }
+.contact .outline { border-color: #72859b; }
+.contact .outline:hover { background: #2b4059; border-color: var(--accent); }
+@media (max-width: 700px) {
+  .about { grid-template-columns: 1fr; }
+  .about h2 { font-size: clamp(3.35rem, 10vw, 5.3rem); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .project:hover img, .project:focus-visible img { scale: none; }
+}
 </style>
 <script defer src="motion.js"></script><script defer src="project-images.js"></script><script defer src="resume.js"></script>
 </head>
@@ -231,12 +268,12 @@ h3 { font-size: clamp(1.7rem, 3vw, 2.35rem); line-height: .99; letter-spacing: .
 </section>
 <section class="section wrap about" id="about" aria-labelledby="about-title">
 <div class="reveal"><p class="label accent">About me</p><h2 id="about-title">From frontend to <em>full builds.</em></h2></div>
-<div class="reveal"><p class="lead">I’m Osama, a Senior WordPress Developer based in Karachi, Pakistan.</p><p>I’ve been building websites since 2016 and currently work as Assistant Manager – Web Development at Cyberonix Consulting. My work spans WordPress and Shopify, theme customization, PHP, and responsive frontend development. I also work with international clients through Upwork.</p></div>
+<div class="about-copy reveal"><p class="lead">I’m Osama, a Senior WordPress Developer based in Karachi, Pakistan.</p><p>I’ve been building websites since 2016 and currently work as Assistant Manager – Web Development at Cyberonix Consulting.</p><p>I work with local and international clients on WordPress and Shopify builds, theme customization, PHP, and responsive frontend development.</p><dl class="about-facts"><div><dt>Building websites since</dt><dd>2016</dd></div><div><dt>Upwork Job Success</dt><dd>100%</dd></div></dl></div>
 </section>
 <section class="section wrap" id="skills" aria-labelledby="skills-title"><h2 class="reveal" id="skills-title">Technical <em>skills.</em></h2><div class="skills-grid"><article class="skill reveal"><h3>CMS & e-commerce</h3><ul><li>WordPress</li><li>WooCommerce</li><li>Shopify</li><li>Theme customization</li></ul></article><article class="skill reveal"><h3>Frontend</h3><ul><li>HTML5</li><li>CSS3</li><li>Sass</li><li>JavaScript</li><li>jQuery</li><li>Bootstrap</li><li>React.js</li><li>Responsive design</li><li>PSD to HTML</li></ul></article><article class="skill reveal"><h3>Backend & tools</h3><ul><li>PHP</li><li>MySQL</li><li>GitHub</li><li>XAMPP</li><li>Technical troubleshooting</li></ul></article></div></section>
 <section class="section wrap" id="services" aria-labelledby="services-title"><h2 class="reveal" id="services-title">Website <em>services.</em></h2><div class="services-grid"><article class="service reveal"><h3>Custom Websites</h3><p>Responsive websites tailored to your content, branding, and integrations.</p></article><article class="service reveal"><h3>WordPress Websites</h3><p>Custom themes, editable layouts, and WordPress functionality built around your workflow.</p></article><article class="service reveal"><h3>E-commerce Websites</h3><p>WooCommerce and Shopify storefronts with product, checkout, and payment setup.</p></article><article class="service reveal"><h3>Website Maintenance</h3><p>Updates, backups, and troubleshooting to keep your website running reliably.</p></article><article class="service reveal"><h3>Website Security</h3><p>WordPress hardening, access reviews, and secure update practices.</p></article><article class="service reveal"><h3>Website Optimization</h3><p>Image, caching, and frontend improvements to help pages load faster.</p></article></div></section>
 <section class="section wrap experience" id="experience" aria-labelledby="experience-title"><div class="reveal"><h2 id="experience-title">Work <em>experience.</em></h2><p>BS Computer Science · Federal Urdu University of Arts, Science &amp; Technology</p><p>Certified in WordPress Development and Front-End Development by Hamari Academy.</p></div><ol class="timeline"><li class="reveal"><p class="label">Jan 2024 – Present</p><div><h3>Assistant Manager – Web Development</h3><p>Cyberonix Consulting</p></div></li><li class="reveal"><p class="label">Jan 2023 – Jan 2024</p><div><h3>Senior Executive – Web Development</h3><p>Cyberonix Consulting</p></div></li><li class="reveal"><p class="label">Feb 2021 – Jan 2023</p><div><h3>Executive – Web Development</h3><p>ABTACH LTD</p></div></li><li class="reveal"><p class="label">Mar 2020 – Feb 2021</p><div><h3>Full-stack Developer</h3><p>R & F Communication · Freelance</p></div></li><li class="reveal"><p class="label">2020 – 2021</p><div><h3>WordPress Developer</h3><p>ITProfessionist</p></div></li><li class="reveal"><p class="label">Nov 2019 – Jul 2020</p><div><h3>Frontend Web Developer</h3><p>Falcontech Ventures · Part-time</p></div></li><li class="reveal"><p class="label">Sep 2016 – 2019</p><div><h3>Web Developer</h3><p>Hamari Academy</p></div></li></ol></section>
-<section class="section contact" id="contact" aria-labelledby="contact-title"><div class="wrap reveal"><p class="label">Contact</p><h2 id="contact-title">Let’s talk about<br>your website.</h2><div class="actions"><a class="button dark" href="https://wa.me/923412100680?text=Hi%20Osama%2C%20I%27d%20like%20to%20discuss%20a%20website%20project." target="_blank" rel="noopener">Chat on WhatsApp <span>↗</span></a><a class="button outline" href="https://www.upwork.com/freelancers/~015bd002a3b206b6b2" target="_blank" rel="noopener">Hire me on Upwork <span>↗</span></a></div></div></section>
+<section class="section contact" id="contact" aria-labelledby="contact-title"><div class="wrap contact-panel"><p class="label reveal">Contact</p><h2 class="reveal" id="contact-title">Let’s talk about <em>your website.</em></h2><p class="contact-copy reveal">Tell me what you’d like to build, improve, or maintain.</p><div class="actions reveal"><a class="button dark" href="https://wa.me/923412100680?text=Hi%20Osama%2C%20I%27d%20like%20to%20discuss%20a%20website%20project." target="_blank" rel="noopener">Chat on WhatsApp <span>↗</span></a><a class="button outline" href="https://www.upwork.com/freelancers/~015bd002a3b206b6b2" target="_blank" rel="noopener">Hire me on Upwork <span>↗</span></a></div></div></section>
 </main>
 <footer class="wrap footer"><span>© Osama Shahzad</span><a href="https://www.linkedin.com/in/osama-shahzad-74116a132/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="#top">Back to top ↑</a></footer>
 </body></html>
