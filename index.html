@@ -251,7 +251,68 @@ summary::-webkit-details-marker {display:none;}
  .skills-lab {grid-row:2;}
  .skills-grid {grid-row:1;}
 }
-.service-name{font-size:clamp(1.05rem,1.8vw,1.42rem);font-weight:750}</style>
+.service-name{font-size:clamp(1.05rem,1.8vw,1.42rem);font-weight:750}:root{--ink:#080a0d;--paper:#f5f3ef;--dm:#bdc3cd;--line:#343a44;--blue:#5ba4ff}
+.wrap{width:min(1410px,calc(100% - clamp(36px,8vw,136px)))}
+.header{background:#080a0df0}
+.header-cta{border:1px solid #4a5f7d;border-radius:99px;padding:9px 15px}
+.studio-hero{background:#080a0d}
+.studio-hero .hero{min-height:min(810px,calc(100svh - 72px));display:grid;grid-template-columns:1fr;align-items:end;padding-block:clamp(52px,9vw,125px) clamp(65px,8vw,115px);position:relative}
+.studio-hero .hero-copy{position:relative;z-index:3;width:min(670px,66%);padding:0}
+.studio-hero .portrait{position:absolute;inset:0 0 0 28%;display:block;width:auto;max-width:none;padding:0;border:0;background:transparent;box-shadow:none}
+.studio-hero .portrait-frame{position:absolute;inset:0;aspect-ratio:auto;height:100%;background:#101721}
+.studio-hero .portrait-frame img{height:100%;object-position:55% 37%;filter:grayscale(.83) brightness(.8)}
+.studio-hero .portrait::after{display:block;z-index:1;background:linear-gradient(90deg,#080a0d 0%,#080a0d99 25%,transparent 65%),linear-gradient(0deg,#080a0d 0%,transparent 50%)}
+.studio-hero .portrait>figcaption{position:absolute;z-index:2;bottom:14px;right:0;padding:8px 0;gap:12px}
+.studio-hero .hero-code{z-index:2;right:0;bottom:70px}
+.studio-hero h1{font-size:clamp(5.1rem,11vw,11.6rem);margin:22px 0 25px}
+.studio-hero .button{border-radius:99px}
+.work{background:#080a0d}
+.work h2{font-size:clamp(3.2rem,7.1vw,7rem)}
+.featured{gap:clamp(12px,2vw,30px)}
+.featured .project{position:relative;display:block;isolation:isolate;background:#121923;border:1px solid #303a4a;border-radius:3px}
+.featured .project-visual{position:relative;background:#111722}
+.featured .project-visual::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(0deg,#070a16bd,transparent 60%);opacity:0;transition:opacity .32s}
+.featured .project img{aspect-ratio:4/3;filter:saturate(.75);transition:scale .6s cubic-bezier(.18,.7,.22,1),filter .35s}
+.featured .project:hover img,.featured .project:focus-visible img{scale:1.09;filter:saturate(1.1)}
+.featured .project:hover .project-visual::after,.featured .project:focus-visible .project-visual::after{opacity:1}
+.featured .project-meta{min-height:81px;background:#121923;transition:background .3s}
+.featured .project:hover .project-meta,.featured .project:focus-visible .project-meta{background:#1d2e47}
+.project .arrow{transition:transform .3s,background .3s,color .3s}
+.project:hover .arrow,.project:focus-visible .arrow{transform:rotate(12deg);background:var(--blue);color:#081523}
+.project-archive{margin-top:32px}
+.about{position:relative;margin-block:0;padding:clamp(55px,10vw,150px) 0;border:0;border-top:1px solid var(--line);background:transparent;border-radius:0;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center}
+.about h2{font-size:clamp(3.15rem,6.8vw,6.8rem);max-width:13ch}
+.about-visual{padding:clamp(14px,3vw,45px);background:radial-gradient(ellipse at 20% 0%,#1d304b,#101722 72%);border:1px solid #364960}
+.about-facts dd{font-size:clamp(2.8rem,5vw,5.4rem)}
+.skills-section{background:#101722}
+.skills-layout{gap:clamp(18px,4vw,64px)}
+.skill{background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:12px 0 19px}
+.skills-lab .code-window{border-radius:3px}
+.services-section{background:#080a0d}
+.services-intro h2{font-size:clamp(3.1rem,6.2vw,6.1rem)}
+.services-grid{border:0;border-top:1px solid var(--line);border-radius:0;background:transparent;padding:0}
+.services-grid .service summary{padding:22px 8px;transition:padding .25s,background .25s,color .25s}
+.services-grid .service summary:hover,.services-grid .service summary:focus-visible,.services-grid .service[open] summary{padding-inline:17px;background:#172234;color:#a7ceff}
+.service p{padding:12px 17px 21px}
+.experience{border-top:1px solid var(--line)}
+.timeline{border:0;border-radius:0;background:none}
+.timeline li{transition:background .25s}
+.timeline li:hover{background:#121d2d}
+.contact{min-height:clamp(440px,68vh,700px);display:grid;align-items:center;background:radial-gradient(ellipse at 50% 95%,#1d3457,#101725 48%,#080a0d 77%)}
+.contact h2{font-size:clamp(3.6rem,8vw,8rem)}
+.contact .button{border-radius:99px}
+@media(max-width:700px){
+.studio-hero .hero{min-height:0;display:flex;flex-direction:column-reverse;align-items:stretch;gap:14px;padding-block:22px 48px}
+.studio-hero .hero-copy{width:100%}
+.studio-hero .portrait{position:relative;inset:auto;min-height:210px;aspect-ratio:1.35}
+.studio-hero .portrait::after{background:linear-gradient(0deg,#080a0d 0%,transparent 55%)}
+.studio-hero .hero-code{right:5px;bottom:26px}
+.studio-hero .portrait>figcaption{display:none}
+.studio-hero h1{font-size:clamp(4.2rem,17vw,7rem);margin-block:16px 19px}
+.about{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){.featured .project:hover img,.featured .project:focus-visible img{scale:none}.project:hover .arrow,.project:focus-visible .arrow{transform:none}}
+</style>
 <script defer src="motion.js?v=2"></script>
 </head>
 <body>
