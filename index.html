@@ -149,6 +149,41 @@ h3{font-weight:750;font-size:clamp(1.12rem,2vw,1.65rem);line-height:1.18;letter-
  .project-stage,.services-intro {grid-template-columns:1fr}
 }
 @media(max-width:470px){.services-grid{grid-template-columns:1fr}.service{min-height:0}}
+:root{--paper:#f1eee7;--ink:#11151b;--line:#344252}
+body{background:#11151b}
+.work{background:#151b24}
+.services-section{background:#11151b;border-block:1px solid var(--line)}
+.services-layout{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,7vw,110px)}
+.services-intro{display:block;position:sticky;top:102px}
+.services-intro h2{margin-bottom:20px}
+.services-intro p,.service p{color:var(--dm)}
+.services-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px}
+.service{background:none;border:0;border-top:1px solid var(--line);border-radius:0;min-height:0;padding:19px 0}
+.project-visual{background:#222d3b;border-color:#405167}
+.browser-bar{color:#b8c8db}
+.about{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center}
+.about-copy{grid-column:1;grid-row:1}
+.about-visual{grid-column:2;grid-row:1}
+.about h2{margin-bottom:24px}
+.about-facts{margin-top:20px}
+.skills-section{background:#151d28}
+.skills-layout{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.skills-lab{grid-column:1;grid-row:1}
+.skills-grid{grid-column:2;grid-row:1}
+.experience{grid-template-columns:1fr;gap:14px}
+.timeline li{grid-template-columns:minmax(120px,.3fr) 1fr}
+.contact{background:#141d2a;text-align:left}
+.contact-panel{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 26px;align-items:center;padding:clamp(22px,5vw,64px)}
+.contact h2,.contact-copy{margin:0}
+.contact-panel>.label,.contact-copy{grid-column:1}
+.contact .actions{grid-column:2;grid-row:2;justify-content:flex-start;margin:0}
+@media(max-width:700px){
+.services-layout,.about,.skills-layout,.contact-panel{grid-template-columns:1fr}
+.about-copy,.about-visual,.skills-lab,.skills-grid,.contact .actions{grid-column:auto;grid-row:auto}
+.services-intro{position:static}
+.contact .actions{margin-top:10px}
+}
+@media(max-width:510px){.services-grid,.timeline li{grid-template-columns:1fr}}
 </style>
 <script defer src="motion.js?v=2"></script>
 </head>
@@ -183,25 +218,18 @@ h3{font-weight:750;font-size:clamp(1.12rem,2vw,1.65rem);line-height:1.18;letter-
 </section>
 <section class="section work" id="work" aria-labelledby="work-title"><div class="wrap">
 <h2 class="reveal" id="work-title">Featured <em>projects.</em></h2>
-<div class="project-stage">
-<img src="kopikups.webp" width="1200" height="750" alt="KopiKups homepage" loading="lazy">
-<div><p class="label">Featured project <span class="stage-count">1 / 3</span></p>
-<h3>KopiKups</h3><a class="stage-link" href="https://kopikups.com/" target="_blank" rel="noopener">Visit website ↗</a>
-<div class="stage-controls" hidden><button aria-label="Previous featured project" type="button">←</button><button aria-label="Next featured project" type="button">→</button></div></div>
-</div>
 <div class="featured"><a class="project reveal" href="https://kopikups.com/" target="_blank" rel="noopener" aria-label="Visit KopiKups"><div class="project-visual" style="--project:#b0603e"><div class="browser-bar"><i></i><i></i><i></i><span>kopikups.com</span></div><img src="kopikups.webp" alt="KopiKups homepage" loading="lazy" width="1200" height="750"></div><div class="project-meta"><div><p class="label">Coffee &amp; hospitality</p><h3>KopiKups</h3></div><span class="arrow" aria-hidden="true">↗</span></div></a><a class="project reveal" href="https://mysticbeauty.salon/" target="_blank" rel="noopener" aria-label="Visit Mystic Beauty Salon"><div class="project-visual" style="--project:#765269"><div class="browser-bar"><i></i><i></i><i></i><span>mysticbeauty.salon</span></div><img src="mystic.webp" alt="Mystic Beauty Salon homepage" loading="lazy" width="1200" height="750"></div><div class="project-meta"><div><p class="label">Beauty &amp; wellness</p><h3>Mystic Beauty Salon</h3></div><span class="arrow" aria-hidden="true">↗</span></div></a><a class="project reveal" href="https://saharalabeer.com/" target="_blank" rel="noopener" aria-label="Visit Sahar Al Abeer"><div class="project-visual" style="--project:#876030"><div class="browser-bar"><i></i><i></i><i></i><span>saharalabeer.com</span></div><img src="sahara.webp" alt="Sahar Al Abeer homepage" loading="lazy" width="1200" height="750"></div><div class="project-meta"><div><p class="label">Fragrance &amp; e-commerce</p><h3>Sahar Al Abeer</h3></div><span class="arrow" aria-hidden="true">↗</span></div></a></div>
 <h3 class="more-title reveal">More projects</h3>
 <div class="more"><a class="project reveal" href="https://integratedigi.com/" target="_blank" rel="noopener" aria-label="Visit Integrate Digi"><div class="project-visual" style="--project:#305b70"><div class="browser-bar"><i></i><i></i><i></i><span>integratedigi.com</span></div><img src="integrate.webp" alt="Integrate Digi homepage" loading="lazy" width="1200" height="750"></div><div class="project-meta"><div><p class="label">Digital agency</p><h3>Integrate Digi</h3></div><span class="arrow" aria-hidden="true">↗</span></div></a><a class="project reveal" href="https://ontheclarencecamping.com.au/" target="_blank" rel="noopener" aria-label="Visit On The Clarence Camping"><div class="project-visual" style="--project:#52633c"><div class="browser-bar"><i></i><i></i><i></i><span>ontheclarencecamping.com.au</span></div><img src="clarence.webp" alt="On The Clarence Camping homepage" loading="lazy" width="1200" height="750"></div><div class="project-meta"><div><p class="label">Travel &amp; hospitality</p><h3>On The Clarence Camping</h3></div><span class="arrow" aria-hidden="true">↗</span></div></a><a class="project reveal" href="https://axotechsolutions.com/" target="_blank" rel="noopener" aria-label="Visit Axotech Solutions"><div class="project-visual" style="--project:#3f5377"><div class="browser-bar"><i></i><i></i><i></i><span>axotechsolutions.com</span></div><div class="art" aria-hidden="true"><span>Axotech Solutions</span></div></div><div class="project-meta"><div><p class="label">Technology services</p><h3>Axotech Solutions</h3></div><span class="arrow" aria-hidden="true">↗</span></div></a><a class="project reveal" href="https://somethingbeautifulspa.com/" target="_blank" rel="noopener" aria-label="Visit Something Beautiful Spa"><div class="project-visual" style="--project:#856079"><div class="browser-bar"><i></i><i></i><i></i><span>somethingbeautifulspa.com</span></div><img src="something.webp" alt="Something Beautiful Spa homepage" loading="lazy" width="1200" height="750"></div><div class="project-meta"><div><p class="label">Beauty &amp; wellness</p><h3>Something Beautiful Spa</h3></div><span class="arrow" aria-hidden="true">↗</span></div></a><a class="project reveal" href="https://rpmburn.com/" target="_blank" rel="noopener" aria-label="Visit RPM Burn"><div class="project-visual" style="--project:#98403c"><div class="browser-bar"><i></i><i></i><i></i><span>rpmburn.com</span></div><img src="rpm.webp" alt="RPM Burn homepage" loading="lazy" width="1200" height="750"></div><div class="project-meta"><div><p class="label">Fitness &amp; booking</p><h3>RPM Burn</h3></div><span class="arrow" aria-hidden="true">↗</span></div></a><a class="project reveal" href="https://mybookishjournalbundles.com/" target="_blank" rel="noopener" aria-label="Visit My Bookish Journal Bundles"><div class="project-visual" style="--project:#79644a"><div class="browser-bar"><i></i><i></i><i></i><span>mybookishjournalbundles.com</span></div><img src="bookish.webp" alt="My Bookish Journal Bundles homepage" loading="lazy" width="1200" height="750"></div><div class="project-meta"><div><p class="label">Retail &amp; e-commerce</p><h3>My Bookish Journal Bundles</h3></div><span class="arrow" aria-hidden="true">↗</span></div></a></div>
 </div></section>
 <section class="section wrap about" id="about" aria-labelledby="about-title">
-<div class="reveal"><p class="label accent">About me</p><h2 id="about-title">Built with care, <em>down to the code.</em></h2><figure class="code-window"><figcaption>functions.php · WordPress theme</figcaption><pre><code><span class="syntax">&lt;?php</span>
+<div class="about-visual reveal"><figure class="code-window"><figcaption>functions.php · WordPress theme</figcaption><pre><code><span class="syntax">&lt;?php</span>
 <span class="syntax">add_action</span>( 'wp_enqueue_scripts', static function () {
     wp_enqueue_style(
         'portfolio-theme',
         get_stylesheet_uri()
     );
-} );</code></pre></figure></div>
-<div class="about-copy reveal"><p class="lead">I’m Osama, a Senior WordPress and PHP Developer based in Karachi, Pakistan.</p><p>I’ve been building websites since 2016 and currently work as Assistant Manager – Web Development at Cyberonix Consulting.</p><p>I work with local and international clients on WordPress and Shopify builds, theme customization, PHP, and responsive frontend development.</p><dl class="about-facts"><div><dt>Building websites since</dt><dd>2016</dd></div><div><dt>Upwork Job Success</dt><dd>100%</dd></div></dl></div>
+} );</code></pre></figure></div><div class="about-copy"><p class="label accent">About me</p><h2 id="about-title">Built with care, <em>down to the code.</em></h2><p class="lead">I’m Osama, a Senior WordPress and PHP Developer based in Karachi, Pakistan.</p><p>I’ve been building websites since 2016 and currently work as Assistant Manager – Web Development at Cyberonix Consulting.</p><p>I work with local and international clients on WordPress and Shopify builds, theme customization, PHP, and responsive frontend development.</p><dl class="about-facts"><div><dt>Building websites since</dt><dd>2016</dd></div><div><dt>Upwork Job Success</dt><dd>100%</dd></div></dl></div>
 </section>
 <section class="section skills-section" id="skills" aria-labelledby="skills-title"><div class="wrap"><h2 class="reveal" id="skills-title">My <em>toolkit.</em></h2><div class="skills-layout"><div class="skills-grid"><article class="skill reveal"><h3>CMS & e-commerce</h3><ul><li>WordPress</li><li>WooCommerce</li><li>Shopify</li><li>Theme customization</li></ul></article><article class="skill reveal"><h3>Frontend</h3><ul><li>HTML5</li><li>CSS3</li><li>Sass</li><li>JavaScript</li><li>jQuery</li><li>Bootstrap</li><li>React.js</li><li>Responsive design</li><li>PSD to HTML</li></ul></article><article class="skill reveal"><h3>Backend & tools</h3><ul><li>PHP</li><li>MySQL</li><li>GitHub</li><li>XAMPP</li><li>Technical troubleshooting</li></ul></article></div><div class="skills-lab">
 <figure class="code-window reveal"><figcaption>template-parts/card.php</figcaption><pre><code><span class="syntax">&lt;article</span> class="project-card"<span class="syntax">&gt;</span>
@@ -213,37 +241,9 @@ h3{font-weight:750;font-size:clamp(1.12rem,2vw,1.65rem);line-height:1.18;letter-
   gap: <span class="code-value">clamp(1rem, 3vw, 2rem)</span>;
 }</code></pre></figure>
 </div></div></div></section>
-<section class="section light" id="services" aria-labelledby="services-title"><div class="wrap"><div class="services-layout"><div class="services-intro"><h2 class="reveal" id="services-title">How I <em>can help.</em></h2><p>Custom builds, online stores, and ongoing support for existing websites.</p></div><div class="services-grid"><article class="service reveal"><h3>Custom Websites</h3><p>Responsive websites tailored to your content, branding, and integrations.</p></article><article class="service reveal"><h3>WordPress Websites</h3><p>Custom themes, editable layouts, and WordPress functionality built around your workflow.</p></article><article class="service reveal"><h3>E-commerce Websites</h3><p>WooCommerce and Shopify storefronts with product, checkout, and payment setup.</p></article><article class="service reveal"><h3>Website Maintenance</h3><p>Updates, backups, and troubleshooting to keep your website running reliably.</p></article><article class="service reveal"><h3>Website Security</h3><p>WordPress hardening, access reviews, and secure update practices.</p></article><article class="service reveal"><h3>Website Optimization</h3><p>Image, caching, and frontend improvements to help pages load faster.</p></article></div></div></div></section>
+<section class="section services-section" id="services" aria-labelledby="services-title"><div class="wrap"><div class="services-layout"><div class="services-intro"><h2 class="reveal" id="services-title">How I <em>can help.</em></h2><p>Custom builds, online stores, and ongoing support for existing websites.</p></div><div class="services-grid"><article class="service reveal"><h3>Custom Websites</h3><p>Responsive websites tailored to your content, branding, and integrations.</p></article><article class="service reveal"><h3>WordPress Websites</h3><p>Custom themes, editable layouts, and WordPress functionality built around your workflow.</p></article><article class="service reveal"><h3>E-commerce Websites</h3><p>WooCommerce and Shopify storefronts with product, checkout, and payment setup.</p></article><article class="service reveal"><h3>Website Maintenance</h3><p>Updates, backups, and troubleshooting to keep your website running reliably.</p></article><article class="service reveal"><h3>Website Security</h3><p>WordPress hardening, access reviews, and secure update practices.</p></article><article class="service reveal"><h3>Website Optimization</h3><p>Image, caching, and frontend improvements to help pages load faster.</p></article></div></div></div></section>
 <section class="section wrap experience" id="experience" aria-labelledby="experience-title"><div class="reveal"><h2 id="experience-title">Work <em>experience.</em></h2><p>BS Computer Science · Federal Urdu University of Arts, Science &amp; Technology</p><p>Certified in WordPress Development and Front-End Development by Hamari Academy.</p></div><ol class="timeline"><li class="reveal"><p class="label">Jan 2024 – Present</p><div><h3>Assistant Manager – Web Development</h3><p>Cyberonix Consulting</p></div></li><li class="reveal"><p class="label">Jan 2023 – Jan 2024</p><div><h3>Senior Executive – Web Development</h3><p>Cyberonix Consulting</p></div></li><li class="reveal"><p class="label">Feb 2021 – Jan 2023</p><div><h3>Executive – Web Development</h3><p>ABTACH LTD</p></div></li><li class="reveal"><p class="label">Mar 2020 – Feb 2021</p><div><h3>Full-stack Developer</h3><p>R & F Communication · Freelance</p></div></li><li class="reveal"><p class="label">2020 – 2021</p><div><h3>WordPress Developer</h3><p>ITProfessionist</p></div></li><li class="reveal"><p class="label">Nov 2019 – Jul 2020</p><div><h3>Frontend Web Developer</h3><p>Falcontech Ventures · Part-time</p></div></li><li class="reveal"><p class="label">Sep 2016 – 2019</p><div><h3>Web Developer</h3><p>Hamari Academy</p></div></li></ol></section>
 <section class="section contact" id="contact" aria-labelledby="contact-title"><div class="wrap contact-panel"><p class="label reveal">Contact</p><h2 class="reveal" id="contact-title">Let’s talk about <em>your website.</em></h2><p class="contact-copy reveal">Tell me what you’d like to build, improve, or maintain.</p><div class="actions reveal"><a class="button dark" href="https://wa.me/923412100680?text=Hi%20Osama%2C%20I%27d%20like%20to%20discuss%20a%20website%20project." target="_blank" rel="noopener">Chat on WhatsApp <span>↗</span></a><a class="button outline" href="https://www.upwork.com/freelancers/~015bd002a3b206b6b2" target="_blank" rel="noopener">Hire me on Upwork <span>↗</span></a></div></div></section>
 </main>
 <footer class="wrap footer"><span>© Osama Shahzad</span><a href="https://www.linkedin.com/in/osama-shahzad-74116a132/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="#top">Back to top ↑</a></footer>
-<script>
-(() => {
-  const stage = document.querySelector('.project-stage');
-  const cards = [...document.querySelectorAll('.featured .project')];
-  const controls = stage.querySelector('.stage-controls');
-  const [previous, next] = controls.querySelectorAll('button');
-  const image = stage.querySelector('img');
-  const title = stage.querySelector('h3');
-  const link = stage.querySelector('.stage-link');
-  const count = stage.querySelector('.stage-count');
-  let index = 0;
-  function select(step) {
-    index = (index + step + cards.length) % cards.length;
-    const card = cards[index];
-    const preview = card.querySelector('img');
-    image.src = preview.getAttribute('src');
-    image.alt = preview.alt;
-    title.textContent = card.querySelector('h3').textContent;
-    link.href = card.href;
-    count.textContent = `${index + 1} / ${cards.length}`;
-    if (window.gsap && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      gsap.fromTo(image, { opacity: .25, y: 5 }, { opacity: 1, y: 0, duration: .35, overwrite: true, clearProps: 'opacity,transform' });
-    }
-  }
-  controls.hidden = false;
-  previous.addEventListener('click', () => select(-1));
-  next.addEventListener('click', () => select(1));
-})();
-</script></body></html>
+</body></html>
